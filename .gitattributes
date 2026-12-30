@@ -1,0 +1,3 @@
+*.so binary
+*.ko binary
+kernelsu/ksud-* binary

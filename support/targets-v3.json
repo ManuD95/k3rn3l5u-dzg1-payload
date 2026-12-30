@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 3,
+  "payloads": [
+    {
+      "payloadId": "e3q-S928BXXS6DZG1-k3rn3l5u",
+      "displayName": "Galaxy S24 Ultra (International) | DZG1 | KernelSU 3.2.5 (K3rn3L5U manager)",
+      "models": [
+        "SM-S928B"
+      ],
+      "kernelVersions": [
+        "6.1.145",
+        "6.1.145-android14-11-33419968-abS928BXXS6DZG1"
+      ],
+      "exploit": {
+        "url": "https://raw.githubusercontent.com/ManuD95/k3rn3l5u-dzg1-payload/main/artifacts/e3q-S928BXXS6DZG1/cve-2026-43499-app-diag.so",
+        "size": 104128,
+        "sha256": "c3804ea68ab65fecf1696800d440a0f8551415d76cd31b7dc3d63ffe21308f1a"
+      },
+      "kernelsu": {
+        "url": "https://raw.githubusercontent.com/ManuD95/k3rn3l5u-dzg1-payload/main/kernelsu/ksud-e3q-S928BXXS6DZG1-k3rn3l5u",
+        "size": 3617664,
+        "sha256": "0fc34de0288639ab861fb633d64de926bf39a0f2764edadae52fbd44876cb655",
+        "version": "3.2.5"
+      }
+    }
+  ]
+}
